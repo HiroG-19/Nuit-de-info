@@ -1,0 +1,27 @@
+.flex-container {
+    display: grid;
+    align-items: center;
+    grid-template-columns: 1fr 1fr auto;
+}
+
+.box {
+    display: flex;
+    background: linear-gradient(150deg, #333, #4eb4e3, #4eb);
+    background-size: 400% 400%;
+    animation: gradientAnimation 10s ease infinite;
+    padding: 20px;
+    margin: 20px 0;
+    width: 20dvw;
+    height: 50dvh;
+    border-radius: 10px;
+    text-align: center;
+    color: #fff;
+    flex-direction: column;
+    justify-content: end;
+    transition: transform 0.3s ease-in-out;
+}
+
+.box:hover {
+    transform: scale(1.05);
+    background: linear-gradient(150deg, #333, #4eb4e3, #4eb);
+}

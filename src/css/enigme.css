@@ -1,0 +1,62 @@
+.enigme-container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #333;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.enigme-block {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #646cff;
+    box-shadow: 0 0 5px rgba(100, 108, 255, 0.5);
+}
+
+.button-enigme {
+    width: 50%;
+    padding: 12px;
+    border: none;
+    background: #121111;
+    color: white;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: all 0.4s ease-in-out;
+    font-weight: bold;
+}
+
+.button-enigme:hover {
+    background-color: #fff;
+    color: #121111;
+    font-weight: bold;
+}
+
+.message {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.success {
+    color: green;
+}
+
+.error {
+    color: red;
+}
